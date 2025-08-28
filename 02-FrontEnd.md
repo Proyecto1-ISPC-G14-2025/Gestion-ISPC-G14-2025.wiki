@@ -12,7 +12,7 @@ Crear un menú principal con las siguientes opciones: Inicio, Presentación, Int
 1. Página Presentación: Crear esta página, que servirá como portada del sitio. Incluir las consignas de valoración y el listado de los integrantes que las aceptan.(Misión, Visión)
 1. Página Contacto: Crear una página con al menos 3 formas de contacto para el grupo (formulario de contacto, e-mail, web, redes sociales).
 1. Contenido Individual:
-* Sección HOME (Quienes Somos) Cada integrante del grupo creará una página con su Currículum Vitae (CV) personal.
+1. Sección HOME (Quienes Somos) Cada integrante del grupo creará una página con su Currículum Vitae (CV) personal.
 
 
  ## Responsabilidades 
