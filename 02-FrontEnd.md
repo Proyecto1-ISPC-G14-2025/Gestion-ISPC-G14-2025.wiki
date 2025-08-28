@@ -4,7 +4,8 @@
 * Diseño del Menú de Navegación:
 Crear un menú principal con las siguientes opciones: Inicio, Presentación, Integrantes, Tecnologías, Experiencia laboral y Contacto.
 
-<img width="1034" height="93" alt="image" src="https://github.com/user-attachments/assets/229b14f3-bc24-43ee-b169-ae893995c6e9" />
+<img width="1510" height="340" alt="image" src="https://github.com/user-attachments/assets/461b3daf-ab6d-455c-afb1-3c02c03aa70c" />
+
 
 
 ## Creación de Páginas Clave:
