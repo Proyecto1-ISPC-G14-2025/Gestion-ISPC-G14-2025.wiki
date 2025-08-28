@@ -25,6 +25,14 @@ Crear un menú principal con las siguientes opciones: Inicio, Presentación, Int
 
 * Creación de Usuarios (Inicial): Usuario Administrador creado.
 
+## Evidencia de instalacion del proyecto de manera local 
+
+* http://localhost/grupo14si/wp-admin/
+
+
+<img width="1575" height="663" alt="image" src="https://github.com/user-attachments/assets/f0de5dae-79bb-4f24-b2b9-434473ccec69" />
+
+<img width="1576" height="637" alt="image" src="https://github.com/user-attachments/assets/97ce3a79-daf7-4e81-aec2-307a7620a5f8" />
 
 
 
