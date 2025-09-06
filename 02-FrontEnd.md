@@ -34,9 +34,12 @@ Crear un menú principal con las siguientes opciones: Inicio, Presentación, Int
 
 <img width="1576" height="637" alt="image" src="https://github.com/user-attachments/assets/97ce3a79-daf7-4e81-aec2-307a7620a5f8" />
 
+Sprint 1
+
+Evidencia de usuarios en hosting
 
 
-
+<img width="716" height="437" alt="image" src="https://github.com/user-attachments/assets/ad96af3a-3c40-4e3b-9699-bf31253dab85" />
 
 
 
