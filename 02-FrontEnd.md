@@ -48,17 +48,22 @@ Crear un menú principal con las siguientes opciones: Inicio, Presentación, Int
 
 **Pagina Integrantes**
 
+**Curriculum Vitae Cesar Ramiro Ruggieri**
+**Curriculum Vitae Juan Ignacio Alonso**
+**Curriculum Vitae Nicolas E. Calmucci**
+
+
 
 **Pagina Tecnologias**
 
 <img width="1486" height="730" alt="image" src="https://github.com/user-attachments/assets/b628778c-9b8a-4ea0-912a-b84657abbd55" />
 
-**Pagina Experiencia Laboral **
+**Pagina Experiencia Laboral**
 
 <img width="1486" height="730" alt="image" src="https://github.com/user-attachments/assets/bff27d7a-098a-4d77-93d0-fa1e3e3d55fb" />
 
 
-**Pagina de contacto **
+**Pagina de contacto**
 
 
 
