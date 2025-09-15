@@ -39,6 +39,8 @@ Crear un menú principal con las siguientes opciones: Inicio, Presentación, Int
 
 [Sitio web desarrollado en Hosting](https://grupo14farmastock.free.nf/)
 
+## Evidencias de cada parte del sitio web desarrollado
+
 **Pagina Home**
 <img width="1486" height="668" alt="image" src="https://github.com/user-attachments/assets/57a88fd2-dd27-4dd1-ba0d-fc28ecc74bf9" />
 
