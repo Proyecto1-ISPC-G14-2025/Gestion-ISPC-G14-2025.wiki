@@ -42,13 +42,9 @@ Crear un menú principal con las siguientes opciones: Inicio, Presentación, Int
 * Evidencia de instalacion local de Wordpress
 <img width="602" height="643" alt="Evidencia xampp - wordpress local 1" src="https://github.com/user-attachments/assets/a0b50467-edca-4f67-ae5b-e9afb5c886f3" />
 
-* Evidencia de instalacion local de Wordpress
-
-<img width="911" height="588" alt="Evidencia xampp - wordpress local 2" src="https://github.com/user-attachments/assets/16f1d2f7-7ef6-4a54-9706-25b0eb1d995f" />
-
 * Evidencia de escritorio instalado local de Wordpress
 
-<img width="598" height="649" alt="image" src="https://github.com/user-attachments/assets/ced16470-a1fc-4728-9d2c-d8d85292a7c7" />
+<img width="573" height="608" alt="image" src="https://github.com/user-attachments/assets/73eafbed-8b78-4d00-b958-d3cad7b17553" />
 
 
 ### Evidencia de instalacion Cesar Ramiro Ruggieri
