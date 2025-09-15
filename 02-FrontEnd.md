@@ -32,6 +32,21 @@ Crear un menú principal con las siguientes opciones: Inicio, Presentación, Int
 
 * http://localhost/grupo14si/wp-admin/
 
+* Xampp
+<img width="669" height="438" alt="evidencia xampp local" src="https://github.com/user-attachments/assets/0f8752d3-e1de-4b34-ad29-cd987ce7b58f" />
+
+* Base de datos local creada para la instalacion de Wordpress
+
+<img width="1325" height="533" alt="evidencia phpmyadmin" src="https://github.com/user-attachments/assets/90b478f5-5b34-476e-b76b-dd64cfa80d8d" />
+
+* Evidencia de instalacion local de Wordpress
+<img width="602" height="643" alt="Evidencia xampp - wordpress local 1" src="https://github.com/user-attachments/assets/a0b50467-edca-4f67-ae5b-e9afb5c886f3" />
+
+* Evidencia de instalacion local de Wordpress
+
+<img width="911" height="588" alt="Evidencia xampp - wordpress local 2" src="https://github.com/user-attachments/assets/16f1d2f7-7ef6-4a54-9706-25b0eb1d995f" />
+
+* Evidencia de escritorio instalado local de Wordpress
 
 <img width="1575" height="663" alt="image" src="https://github.com/user-attachments/assets/f0de5dae-79bb-4f24-b2b9-434473ccec69" />
 
@@ -55,7 +70,7 @@ Crear un menú principal con las siguientes opciones: Inicio, Presentación, Int
 
 **Pagina Presentacion**
 <img width="1287" height="727" alt="image" src="https://github.com/user-attachments/assets/14791414-14d1-4e0a-afdf-55b1d1d3d0f8" />
-<img width="1347" height="732" alt="image" src="https://github.com/user-attachments/assets/b6747d22-e4f0-42c9-96e3-722f7a9b31fc" />
+
 
 **Pagina Integrantes**
 
