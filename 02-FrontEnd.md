@@ -106,6 +106,9 @@ Crear un menú principal con las siguientes opciones: Inicio, Presentación, Int
 
 <img width="1255" height="725" alt="image" src="https://github.com/user-attachments/assets/0ae1a1fd-8f96-4f80-96e7-9ca4da9468b2" />
 
+<img width="1184" height="408" alt="image" src="https://github.com/user-attachments/assets/c158f447-cbbd-439c-a349-945b5a4bb8e7" />
+
+
 ## Evidencia de paginas de curriculum vitae de cada integrante
 
 <img width="1387" height="390" alt="image" src="https://github.com/user-attachments/assets/b6b3c21c-6566-4789-8df6-b731ffa1521f" />
