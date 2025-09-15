@@ -40,6 +40,29 @@ Crear un menú principal con las siguientes opciones: Inicio, Presentación, Int
 
 [Sitio web desarrollado en Hosting](https://grupo14farmastock.free.nf/)
 
+**Pagina Home**
+<img width="1486" height="668" alt="image" src="https://github.com/user-attachments/assets/57a88fd2-dd27-4dd1-ba0d-fc28ecc74bf9" />
+
+**Pagina Presentacion**
+<img width="1287" height="727" alt="image" src="https://github.com/user-attachments/assets/14791414-14d1-4e0a-afdf-55b1d1d3d0f8" />
+<img width="1347" height="732" alt="image" src="https://github.com/user-attachments/assets/b6747d22-e4f0-42c9-96e3-722f7a9b31fc" />
+
+**Pagina Integrantes**
+
+
+**Pagina Tecnologias**
+
+<img width="1486" height="730" alt="image" src="https://github.com/user-attachments/assets/b628778c-9b8a-4ea0-912a-b84657abbd55" />
+
+**Pagina Experiencia Laboral **
+
+<img width="1486" height="730" alt="image" src="https://github.com/user-attachments/assets/bff27d7a-098a-4d77-93d0-fa1e3e3d55fb" />
+
+
+**Pagina de contacto **
+
+
+
 ##  Evidencia de usuarios en hosting
 
 
