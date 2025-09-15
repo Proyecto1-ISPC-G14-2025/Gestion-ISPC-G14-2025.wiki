@@ -50,6 +50,19 @@ Crear un menú principal con las siguientes opciones: Inicio, Presentación, Int
 
 ### Evidencia de instalacion local Juan Ignacio Alonso
 
+* http://localhost/grupo14si/wp-admin/
+
+* Xampp
+<img width="669" height="438" alt="evidencia xampp local" src="https://github.com/user-attachments/assets/0f8752d3-e1de-4b34-ad29-cd987ce7b58f" />
+
+* Base de datos local creada para la instalacion de Wordpress
+
+<img width="1325" height="533" alt="evidencia phpmyadmin" src="https://github.com/user-attachments/assets/90b478f5-5b34-476e-b76b-dd64cfa80d8d" />
+
+
+* Evidencia de escritorio instalado local de Wordpress
+
+<img width="573" height="608" alt="image" src="https://github.com/user-attachments/assets/73eafbed-8b78-4d00-b958-d3cad7b17553" />
 
 
 ### Sprint 1
