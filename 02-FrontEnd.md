@@ -49,10 +49,15 @@ Crear un menú principal con las siguientes opciones: Inicio, Presentación, Int
 **Pagina Integrantes**
 
 **Curriculum Vitae Cesar Ramiro Ruggieri**
+
+<img width="1313" height="575" alt="image" src="https://github.com/user-attachments/assets/4c94eba7-07d0-4bdc-a409-11cb0fe1e91c" />
+
 **Curriculum Vitae Juan Ignacio Alonso**
+
+<img width="1310" height="693" alt="image" src="https://github.com/user-attachments/assets/20fe0207-4b76-439e-a76a-fe9b2029dc8b" />
+
 **Curriculum Vitae Nicolas E. Calmucci**
-
-
+<img width="1291" height="670" alt="image" src="https://github.com/user-attachments/assets/c75eb6a5-3c3a-47f0-ad80-50d346ca0e43" />
 
 **Pagina Tecnologias**
 
@@ -64,6 +69,10 @@ Crear un menú principal con las siguientes opciones: Inicio, Presentación, Int
 
 
 **Pagina de contacto**
+
+<img width="1229" height="619" alt="image" src="https://github.com/user-attachments/assets/a6d036d9-0e28-41da-91b2-70b61395d8b0" />
+
+<img width="1255" height="725" alt="image" src="https://github.com/user-attachments/assets/0ae1a1fd-8f96-4f80-96e7-9ca4da9468b2" />
 
 
 
