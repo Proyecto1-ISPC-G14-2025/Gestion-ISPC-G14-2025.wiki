@@ -40,10 +40,12 @@ Crear un menú principal con las siguientes opciones: Inicio, Presentación, Int
 <img width="1325" height="533" alt="evidencia phpmyadmin" src="https://github.com/user-attachments/assets/90b478f5-5b34-476e-b76b-dd64cfa80d8d" />
 
 
-* Evidencia de escritorio instalado local de Wordpress
+* Evidencia instalacion local de Wordpress
 
 <img width="573" height="608" alt="image" src="https://github.com/user-attachments/assets/73eafbed-8b78-4d00-b958-d3cad7b17553" />
 
+* Evidencia de escritorio instalado local de Wordpress
+<img width="1298" height="586" alt="image" src="https://github.com/user-attachments/assets/6f595895-8342-4398-b633-7a069a969bd9" />
 
 ### Evidencia de instalacion Cesar Ramiro Ruggieri
 
