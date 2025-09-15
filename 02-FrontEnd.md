@@ -76,13 +76,20 @@ Crear un menú principal con las siguientes opciones: Inicio, Presentación, Int
 **Curriculum Vitae Cesar Ramiro Ruggieri**
 
 <img width="1313" height="575" alt="image" src="https://github.com/user-attachments/assets/4c94eba7-07d0-4bdc-a409-11cb0fe1e91c" />
+<img width="1156" height="704" alt="image" src="https://github.com/user-attachments/assets/a2c2174d-822b-4460-9eb5-e0eaa171d50d" />
+<img width="796" height="366" alt="image" src="https://github.com/user-attachments/assets/bf03733c-91f6-485b-b18d-f856086841a7" />
 
 **Curriculum Vitae Juan Ignacio Alonso**
 
 <img width="1310" height="693" alt="image" src="https://github.com/user-attachments/assets/20fe0207-4b76-439e-a76a-fe9b2029dc8b" />
+<img width="1189" height="666" alt="image" src="https://github.com/user-attachments/assets/130e8418-f66c-4223-877d-c3897fb0c03e" />
+<img width="790" height="294" alt="image" src="https://github.com/user-attachments/assets/a915bd84-d454-4954-a150-dc27ab5f7981" />
 
 **Curriculum Vitae Nicolas E. Calmucci**
 <img width="1291" height="670" alt="image" src="https://github.com/user-attachments/assets/c75eb6a5-3c3a-47f0-ad80-50d346ca0e43" />
+<img width="1196" height="343" alt="image" src="https://github.com/user-attachments/assets/dfbb13ad-addb-452f-be0e-aaaa1db47a8b" />
+<img width="799" height="453" alt="image" src="https://github.com/user-attachments/assets/d6ea22b7-4906-4201-aaf2-a05303760a6e" />
+
 
 **Pagina Tecnologias**
 
