@@ -48,7 +48,7 @@ Crear un menú principal con las siguientes opciones: Inicio, Presentación, Int
 
 * Evidencia de escritorio instalado local de Wordpress
 
-<img width="1575" height="663" alt="image" src="https://github.com/user-attachments/assets/f0de5dae-79bb-4f24-b2b9-434473ccec69" />
+<img width="598" height="649" alt="image" src="https://github.com/user-attachments/assets/ced16470-a1fc-4728-9d2c-d8d85292a7c7" />
 
 
 ### Evidencia de instalacion Cesar Ramiro Ruggieri
