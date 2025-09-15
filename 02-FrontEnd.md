@@ -103,11 +103,11 @@ Crear un menú principal con las siguientes opciones: Inicio, Presentación, Int
 **Pagina de contacto**
 
 <img width="1229" height="619" alt="image" src="https://github.com/user-attachments/assets/a6d036d9-0e28-41da-91b2-70b61395d8b0" />
+<img width="1209" height="739" alt="image" src="https://github.com/user-attachments/assets/d1955cb6-d87a-4e70-87df-6deb23d6c362" />
+<img width="1145" height="708" alt="image" src="https://github.com/user-attachments/assets/56d58e96-b4a2-4ec3-8474-d83ed9ab2e53" />
 
-<img width="1255" height="725" alt="image" src="https://github.com/user-attachments/assets/0ae1a1fd-8f96-4f80-96e7-9ca4da9468b2" />
-
-<img width="1184" height="408" alt="image" src="https://github.com/user-attachments/assets/c158f447-cbbd-439c-a349-945b5a4bb8e7" />
-
+<br/>
+<br/>
 
 ## Evidencia de paginas de curriculum vitae de cada integrante
 
