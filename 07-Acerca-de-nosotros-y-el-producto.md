@@ -1,4 +1,4 @@
-# Acerca de nosotros y el producto 
+
 
 **Grupo 14 Sistemas de gestion de inventarios medicos para centro de salud**, es una consultora que desarrolla inventarios para el control de stock de medicamentos e insumos medicos.
 
