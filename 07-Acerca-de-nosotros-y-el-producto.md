@@ -8,8 +8,6 @@ Sus características principales incluyen:
 
 * Control riguroso de fechas de vencimiento para evitar la dispensación de productos caducados.
 
-* Aplicación del principio FIFO (primero en entrar, primero en salir) para rotación adecuada del inventario.
-
 * Establecimiento de niveles de reorden y pedido automático a proveedores para evitar faltantes.
 
 * Realización de inventarios periódicos y auditorías para comparar existencias físicas con registros.
