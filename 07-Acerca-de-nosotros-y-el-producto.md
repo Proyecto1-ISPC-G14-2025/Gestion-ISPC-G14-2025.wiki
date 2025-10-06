@@ -6,8 +6,6 @@ Su producto principal en el mercado es:
 </br>
 Sus características principales incluyen:
 
-* Categorización de productos para facilitar la gestión según tipos como medicamentos con receta, OTC y cuidado personal.
-
 * Control riguroso de fechas de vencimiento para evitar la dispensación de productos caducados.
 
 * Aplicación del principio FIFO (primero en entrar, primero en salir) para rotación adecuada del inventario.
