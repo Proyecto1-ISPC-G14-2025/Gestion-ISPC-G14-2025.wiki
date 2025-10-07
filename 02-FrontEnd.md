@@ -169,7 +169,7 @@ Crear un menú principal con las siguientes opciones: Inicio, Presentación, Int
 <img width="728" height="295" alt="image" src="https://github.com/user-attachments/assets/0b3eea0b-d341-4ee9-894b-28b55dc7f626" />
 <img width="746" height="344" alt="image" src="https://github.com/user-attachments/assets/8e3e1190-079d-4c0c-91d8-3a2583757ad4" />
 
-##Tienda Virtual
+## Tienda Virtual
 
 Nuestra tienda virtual ofrece a los clientes potenciales, nuestros productos que son sistemas de gestion de inventario para centros de salud, la
 estrella del proyecto es "Farmastock" software orientado a la gestion de inventarios de medicamentos en farmacias y clinicas publicas y privadas de 
