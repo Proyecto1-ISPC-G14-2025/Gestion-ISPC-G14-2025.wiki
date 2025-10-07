@@ -149,6 +149,38 @@ Crear un menú principal con las siguientes opciones: Inicio, Presentación, Int
 <img width="716" height="437" alt="image" src="https://github.com/user-attachments/assets/ad96af3a-3c40-4e3b-9699-bf31253dab85" />
 
 
+### Sprint 2 
+
+## Pagina Tecnologias 
+
+<img width="867" height="223" alt="image" src="https://github.com/user-attachments/assets/0b542666-dbbd-4d29-8ac5-6c05d22ad9cb" />
+
+## Busqueda rapida
+
+<img width="758" height="446" alt="image" src="https://github.com/user-attachments/assets/23f2e6cc-264d-4122-837d-55af661bb266" />
+
+<img width="807" height="358" alt="image" src="https://github.com/user-attachments/assets/9cf9aebc-cf47-4d83-ad1f-ac5903824aba" />
+
+## Pagina Experiencia laboral
+
+<img width="790" height="269" alt="image" src="https://github.com/user-attachments/assets/296ff2c9-7782-4d07-bcca-49d10234fa81" />
+
+<img width="745" height="273" alt="image" src="https://github.com/user-attachments/assets/31ad9cdb-29d9-41aa-b24e-80e36d2e5510" />
+<img width="728" height="295" alt="image" src="https://github.com/user-attachments/assets/0b3eea0b-d341-4ee9-894b-28b55dc7f626" />
+<img width="746" height="344" alt="image" src="https://github.com/user-attachments/assets/8e3e1190-079d-4c0c-91d8-3a2583757ad4" />
+
+##Tienda Virtual
+
+<img width="880" height="365" alt="image" src="https://github.com/user-attachments/assets/8081e2af-9d64-4b60-8509-d6f9ecb240c3" />
+
+<img width="947" height="412" alt="image" src="https://github.com/user-attachments/assets/6603acc6-c10c-40c9-8ca1-f2501c96a066" />
+
+<img width="917" height="413" alt="image" src="https://github.com/user-attachments/assets/96327bd6-3768-4846-9c03-93c5a457f52d" />
+
+Nota: no se activo la funcionalidad de carrito ni de plataforma de pago por que no estuvo solicitada en la consigna de trabajo.
+
+
+
 
 
 
